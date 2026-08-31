@@ -1,4 +1,4 @@
-Sistema Bancario · Abstract Factory + IA (Grok / xAI)
+***Sistema Bancario · Abstract Factory + IA (Grok / xAI)***
 
 Aplicación de escritorio en Java (Swing) que ilustra el patrón de diseño Abstract Factory aplicado a un sistema bancario con tres perfiles de cliente (Personal, Empresa, Premium), donde una IA (API de Grok de xAI) decide, a partir de una descripción en lenguaje natural, qué familia de productos corresponde entregar.
 
@@ -93,7 +93,7 @@ Opción C — Script de arranque local (run.sh / run.bat) Para no escribir la ke
 
 bash
 # 1) Edita .env.local y coloca tu key:
-#    GROK_API_KEY=tu_api_key
+#    GROK_API_KEY898676454
 # 2) Ejecuta:
 chmod +x run.sh
 ./run.sh
